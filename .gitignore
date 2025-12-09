@@ -1,0 +1,39 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Environment Variables
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Project specific
+logs/
+*.log
+uploads/
+temp/
+*.db
+*.sqlite3
+models/
+*.pkl
+
+# API Keys and Credentials
+*credentials.json
+*config.json
+*.pem
+*.key
